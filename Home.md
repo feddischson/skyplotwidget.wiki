@@ -122,4 +122,40 @@ for( auto id : skyplotWidget->ids() )
 }
 ```
 
+# Modifying the Widget
 
+``` cpp
+// set the margin between the 0 degree circle and the boarder
+void     setMarginScale    ( float          scale ); 
+
+// set the size of the satellites relative to the widget size
+void     setSatelliteScale ( float          scale );
+
+// set the font size relative to the widget size
+void     setFontScale      ( float          scale );
+
+// set the grid color
+void     setGridColor      ( const QColor & color );
+
+// set the gird width
+void     setGridWidth      ( int            width );
+
+// set the number of elevation ellipses
+void     setEllipses       ( int               no );
+
+// set the number of azimuth crosses
+void     setCrosses        ( int               no );
+
+// set the margin of the grid-labels
+void     setTextMargin     ( int           margin );
+
+// set the blinking interval
+void     setBlinkIntervall ( int        intervall );
+
+// turn on/off grid labels
+void     setWithGridLabels ( int       withLabels );
+
+// turn on/off anti-aliasing
+void     setAntialiased    ( int      antialiased );
+
+```
