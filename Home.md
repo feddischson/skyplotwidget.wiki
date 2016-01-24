@@ -1,4 +1,50 @@
+Adding and Removing Satellites
+==============================
 
+
+Adding
+-------
+
+``` cpp
+// inserts a satellite with 
+// id=0, azimuth = 0 degree, elevation = 90 degree
+// label=QString("")
+// outercolor=Qt::red
+// innerColor=Qt::lightGray
+// fontColor=Qt::black
+// sate = SatelliteState::Visible
+skyplotWidget->insert( 0 );
+
+// inserts a satellite with the same setup as above, but with
+// id=1, azimuth = 20 degree, elevation = 45 degree
+skyplotWidget->insert( 1, 20, 45 );
+
+// inserts a satellite with 
+// id=2, azimuth = 80 degree, elevation = 15 degree,
+// label = "3",
+// outerColor= Qt::red,
+// innerColor=Qt::yellow,
+// fontColor=Qt::blue
+// and with half-visible but marked state
+skyplotWidget->insert( 2, 80, 15,  QString( "3" ), Qt::red, Qt::yellow, Qt::blue,
+      SkyplotWidget::SatelliteState::HalfVisible |
+      SkyplotWidget::SatelliteState::Marked 
+         );
+```
+
+Removing
+----------
+``` cpp
+// removes satellite with id==2
+skyplotWidget->remove( 2 );
+```
+
+Existance check
+-----------------
+``` cpp
+// returns true if there is a satellite with id==2
+skyplotWidget->contains( 2 );
+```
 
 
 Modifying Satellites
